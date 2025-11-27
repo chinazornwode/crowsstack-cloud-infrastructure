@@ -1,1 +1,0 @@
-# crowsstack-cloud-infrastructure
